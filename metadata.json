@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Studio",
+  "description": "High-density project, task, and team knowledge workspace with Kanban boards, sprint roadmaps, tabular records, and workload analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
